@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f1ff;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  width: 380px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(93, 60, 180, 0.2);
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: #4b2aad;
+  margin-bottom: 25px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.auth-box button,
+.welcome-card button,
+.dashboard-header button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: #6c4edb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-box p {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.auth-box a {
+  color: #6c4edb;
+  font-weight: bold;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  color: #4b2aad;
+}
+
+.dashboard-header button {
+  width: 120px;
+}
+
+.welcome-card {
+  margin-top: 40px;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(93, 60, 180, 0.15);
+}
+
+.welcome-card h2 {
+  margin-bottom: 10px;
+}
+
+.welcome-card p {
+  margin-bottom: 20px;
+}
