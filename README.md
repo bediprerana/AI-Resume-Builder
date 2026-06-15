@@ -9,7 +9,6 @@ An AI-powered Resume Builder built using the MERN Stack and Gemini AI. Users can
 ### Authentication
 
 * User Registration & Login
-* JWT Authentication
 * Protected Routes
 
 ### Resume Builder
